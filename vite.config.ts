@@ -1,11 +1,12 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
-import tailwindcss from '@tailwindcss/vite' // <--- 1. Import it
+import tailwindcss from '@tailwindcss/vite'
 
 // https://vitejs.dev/config/
 export default defineConfig({
   plugins: [
     react(),
-    tailwindcss(), // <--- 2. Add it to the plugins array
+    tailwindcss(),
   ],
+  base: '/data-structures-dnd/', // <--- Changed from './' to match your repo name
 })
